@@ -162,7 +162,7 @@
     "@storybook/addon-docs": "9.1.13",
     "@storybook/addon-links": "9.1.13",
     "@storybook/addon-onboarding": "9.1.13",
-    "@storybook/addon-themes": "9.1.13",
+    "@storybook/addon-themes": "9.1.17",
     "@storybook/nextjs": "9.1.13",
     "@storybook/react": "9.1.13",
     "@tanstack/react-devtools": "^0.9.0",
